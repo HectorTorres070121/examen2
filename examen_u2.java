@@ -1,5 +1,6 @@
 import java.util.Scanner;
 public class examen_u2{
+    //desde aqui se inicia el codigo fuente
     public static void main(String [] args){
         //declaracion de variables
         Scanner sc = new Scanner (System.in);
