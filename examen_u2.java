@@ -5,7 +5,7 @@ public class examen_u2{
         int menor_hombre=0, joven_hombre=0, adulto_joven_hombre=0, adulto_hombre=0, adulto_mayor_hombre=0;
         int menor_mujer=0, joven_mujer=0, adulto_joven_mujer=0, adulto_mujer=0, adulto_mayor_mujer=0;
         char continuar='n', sexo;
-
+        //inicio del ciclo while
         while (continuar != 's'){
          System.out.println("ingresa tu sexo(m,f): ");
          sexo = sc.next().charAt(0);
