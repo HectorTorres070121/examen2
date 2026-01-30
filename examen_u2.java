@@ -17,6 +17,7 @@ public class examen_u2{
 
         System.out.println("deseas salir? ");
         continuar= sc.next().charAt(0);
+        //comparacion de edades
         //apartado de hombres
         if(sexo=='m' ){
         }if (edad >=1 && edad <=15){
