@@ -1,6 +1,7 @@
 import java.util.Scanner;
 public class examen_u2{
     public static void main(String [] args){
+        //declaracion de variables
         Scanner sc = new Scanner (System.in);
         int menor_hombre=0, joven_hombre=0, adulto_joven_hombre=0, adulto_hombre=0, adulto_mayor_hombre=0;
         int menor_mujer=0, joven_mujer=0, adulto_joven_mujer=0, adulto_mujer=0, adulto_mayor_mujer=0;
