@@ -45,7 +45,7 @@ public class examen_u2{
             adulto_mayor_mujer++;
         }
         }
-        
+        //impresion en pantalla de lo que se tiene
         //espacio de mujeres
         System.out.println("tienes "+menor_mujer+" mujeres menores");
         System.out.println("tienes "+joven_mujer+" mujeres jovenes");
